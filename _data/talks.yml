@@ -1,50 +1,48 @@
-talks:
-  - title: "Bridges & Breakthroughs: Interdisciplinary Student Conference on Migration"
-    venue: "Committee on Forced Migration, Columbia Global Centers"
-    role: "Lightning Talk Presenter"
-    date: "April 17, 2026"
+# TALKS & PANELS: shown in section 03, in this order (newest first).
+#   date:  e.g. "Apr 17, 2026"
+#   title, venue, role (e.g. Panelist, Moderator, Research presentation)
 
-  - title: "Urban Studies Alumni Career Panel"
-    venue: "The Barnard-Columbia Urban Review (BCUR)"
-    role: "Panelist"
-    date: "April 6, 2026"
-  
-  - title: "Columbia Research Institutes Summit"
-    venue: "The Undergraduate Research and Fellowships Office, Columbia College"
-    role: "Panelist and host"
-    date: "April 2, 2026"
-    
-  - title: "Careers in Social Justice"
-    venue: "The Holder Initiative and Columbia University Law School"
-    role: "Moderator"
-    date: "March 31, 2026"
-
-  - title: "Research 101: Getting Started with Fellowships"
-    venue: "The Undergraduate Research and Fellowships Office, Columbia College"
-    date: "January 13, 2026"
-    
-  - title: "Immigration in the City: Law, Politics, and Social Justice"
-    venue: "The Holder Initiative and Columbia University Law School"
-    role: "Panelist and host"
-    date: "December 2, 2025"
-
-  - title: "Thesis Exchange: Undergraduate Capstone Research Projects at Columbia"
-    venue: "Columbia Research and Fellowships Office"
-    role: "Panelist and host"
-    date: "November 20, 2025"
-
-  - title: "PCA Clustering and Topic Modeling of New York City PPRs Demonstrate Typological Differences in Content and Success Rate of DOI Interventions in City Governance"
-    venue: "Undergraduate Research Expo, Columbia Data Science Institute"
-    date: "November 6, 2025"
-
-  - title: "Histories of Privatization: Examining Culture, Legal Conflict, and Economic Transformation at Adams Morgan Plaza in Washington, DC"
-    venue: "Eric H. Holder Initiative for Civil and Political Rights Research Panel"
-    date: "December 13, 2024"
-
-  - title: "Histories of Privatization: Examining Culture, Legal Conflict, and Economic Transformation at Adams Morgan Plaza in Washington, DC"
-    venue: "Columbia Undergraduate Research Symposium"
-    date: "October 25, 2024"
-
-  - title: "Religion, Politics, and Urban Placemaking: A Contemporary Historical Record of Religious and Political Expression on Public Space in Washington, DC"
-    venue: "IRCPL and Columbia Religion Department"
-    date: "September 2024"
+- date: Apr 17, 2026
+  title: "Bridges & Breakthroughs: Interdisciplinary Student Conference on Migration"
+  venue: Committee on Forced Migration, Columbia Global Centers
+  role: Lightning talk
+- date: Apr 6, 2026
+  title: Urban Studies Alumni Career Panel
+  venue: Barnard-Columbia Urban Review
+  role: Panelist
+- date: Apr 2, 2026
+  title: Columbia Research Institutes Summit
+  venue: Undergraduate Research and Fellowships Office, Columbia College
+  role: Panelist and host
+- date: Mar 31, 2026
+  title: Careers in Social Justice
+  venue: Holder Initiative and Columbia Law School
+  role: Moderator
+- date: Jan 13, 2026
+  title: "Research 101: Getting Started with Fellowships"
+  venue: Undergraduate Research and Fellowships Office, Columbia College
+  role: Speaker
+- date: Dec 2, 2025
+  title: "Immigration in the City: Law, Politics, and Social Justice"
+  venue: Holder Initiative and Columbia Law School
+  role: Panelist and host
+- date: Nov 20, 2025
+  title: "Thesis Exchange: Undergraduate Capstone Research Projects at Columbia"
+  venue: Columbia Research and Fellowships Office
+  role: Panelist and host
+- date: Nov 6, 2025
+  title: PCA Clustering and Topic Modeling of New York City PPRs Demonstrate Typological Differences in Content and Success Rate of DOI Interventions in City Governance
+  venue: Undergraduate Research Expo, Columbia Data Science Institute
+  role: Research presentation
+- date: Dec 13, 2024
+  title: "Histories of Privatization: Examining Culture, Legal Conflict, and Economic Transformation at Adams Morgan Plaza in Washington, DC"
+  venue: Eric H. Holder Initiative Research Panel
+  role: Research presentation
+- date: Oct 25, 2024
+  title: "Histories of Privatization: Examining Culture, Legal Conflict, and Economic Transformation at Adams Morgan Plaza in Washington, DC"
+  venue: Columbia Undergraduate Research Symposium
+  role: Research presentation
+- date: Sept 2024
+  title: "Religion, Politics, and Urban Placemaking: A Contemporary Historical Record of Religious and Political Expression on Public Space in Washington, DC"
+  venue: IRCPL and Columbia Department of Religion
+  role: Research presentation

@@ -1,93 +1,111 @@
 ---
-layout: default
-title: About
+layout: null
 ---
+{%- assign p = site.data.profile -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{ p.name }}</title>
+<meta name="description" content="{{ site.description | strip }}">
+<link rel="canonical" href="https://ishaanbarrett.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ p.name }}">
+<meta property="og:description" content="{{ p.tagline }}">
+<meta property="og:url" content="https://ishaanbarrett.com/">
+<meta property="og:image" content="https://ishaanbarrett.com/assets/images/Barrett_Ishaan.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="bar pad" aria-label="Main"><div class="in">
+  <a class="brand" href="#top" id="brand">{{ p.name }}</a>
+  <ul class="nav acc">
+    <li class="sec"><a href="#experience">Experience</a></li>
+    <li class="sec"><a href="#research">Research</a></li>
+    <li class="sec"><a href="#talks">Talks</a></li>
+    <li class="sec"><a href="#writing">Writing</a></li>
+    <li class="sec"><a href="#education">Education</a></li>
+    <li class="sec"><a href="#skills">Skills</a></li>
+    <li class="sep" aria-hidden="true"></li>
+    <li class="ext"><a href="{{ p.linkedin }}">LinkedIn</a></li>
+    <li class="ext"><a href="mailto:{{ p.email }}">Email</a></li>
+    <li class="ext res"><a href="{{ p.resume | relative_url }}">Resume<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg></a></li>
+  </ul>
+</div></nav>
 
-<div class="about-layout">
-  <div class="about-sidebar">
-    <img src="{{ '/assets/images/Barrett_Ishaan.jpg' | relative_url }}" alt="Ishaan Barrett" class="headshot">
-    <div class="sidebar-name">Ishaan Barrett</div>
-    <div class="sidebar-categories">
-      <span>Public Policy &amp; Government</span>
-      <span>Urban Affairs &amp; Architecture</span>
+<header class="mast pad">
+  <div class="col">
+    <div class="top">
+      <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}">
+      <h1>{{ p.name }}</h1>
     </div>
-    <div class="sidebar-divider"></div>
-    <div class="sidebar-links">
-      <a href="#" id="email-link">Personal Email</a>
-      <a href="http://linkedin.com/in/ishaan-barrett" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-    <script>
-      (function(){
-        var u = 'ishaanbarrett';
-        var d = 'gmail.com';
-        var e = document.getElementById('email-link');
-        e.href = 'mailto:' + u + '@' + d;
-      })();
-    </script>
+    <p class="pos">{{ p.tagline }}</p>
+    <p class="sum">{{ p.about }}</p>
+    <a class="cta" href="mailto:{{ p.email }}">Say hello →</a>
+    <div class="loc acc"><span class="dot"></span><span>{{ p.location }}</span><span>/</span><span id="clock" data-tz="{{ p.timezone }}">--:--</span></div>
   </div>
+</header>
 
-  <div class="about-content">
-    <p class="about-intro">
-      I graduated from Columbia University with a major in Political Science and Urban Studies in May 2026.
-      Originally from Washington, DC, I attended the Maret School before moving to New York for college.
-    </p>
+<main id="main" class="pad"><div class="col">
+  <section id="experience"><h2><span class="acc">01</span>Experience</h2>
+  {%- for x in site.data.experience %}
+    <div class="e"><div class="d acc">{{ x.dates }}</div><div>
+      <h3>{% if x.url %}<a href="{{ x.url }}">{{ x.organization }}</a>{% else %}{{ x.organization }}{% endif %}</h3>
+      <p class="role">{{ x.role }}</p>
+      {%- if x.summary %}<p class="one">{{ x.summary }}</p>{% endif %}
+      {%- if x.details %}<details><summary class="acc">Details</summary><ul>{% for b in x.details %}<li>{{ b }}</li>{% endfor %}</ul></details>{% endif %}
+    </div></div>
+  {%- endfor %}
+  </section>
 
-    <div class="about-body">
-      <p>
-        My current research broadly engages with questions in architectural theory, economics, public policy, and
-        urban affairs. My <a href="{{ '/publications/' | relative_url }}">previous work</a> centers on
-        contemporary urbanism in DC and New York; mayoral governance in New York City; architectural design
-        and urban planning; political criticism, theory, and psychology; and public policy analysis and immigration law.
-      </p>
-      <p>
-        I have been featured in the <em>New York Review of Architecture</em> and published in
-        <em>URBAN</em> magazine at Columbia University GSAPP, the <em>Harvard Urban Review</em>, the
-        <em>Columbia Policy Journal</em>, <em>Pidgin Magazine</em> at the Princeton School of Architecture, 
-        <em>The Journal of Philosophy, Politics & Economics</em> at Brown University, and <em>The Barnard-Columbia Urban Review</em>, 
-        of which I was the former Editor-In-Chief. I am the former President of Columbia Global Research and Consulting, a social
-        impact consulting group at Columbia University that works with nonprofits around the world,
-        concentrating on government, education, and public health.
-      </p>
-      <p>
-        Currently, I <a href="{{ '/cv/' | relative_url }}">work</a> as a Columnist for the <em>Columbia Political Review</em> (CPR)
-        and formerly wrote a column at the <em>Columbia Daily Spectator</em>. My work at <em>Spectator</em> has been featured
-        in the Alex Wagner Podcast "Trumpland" on MSNBC. I have previously held positions at the New York Mayor's Office of Immigrant Affairs (MOIA), 
-        FTI Consulting, and have been selected for numerous competitive research fellowships within and beyond Columbia.
-      </p>
-      <p>
-        I serve as the Founder and Principal of the
-        <a href="http://urbanequityinstitute.org">Urban Equity Institute</a> (UEI), a close-knit global
-        think tank dedicated to tackling pressing, interdisciplinary social issues through innovative
-        research. At UEI, I am also the Co-Director of the
-        <a href="https://urbanequityinstitute.org/dpp-practice">Democracy and Public Policy Practice</a>
-        (DPP), which leads policy work and research on democratic governance and policy reform. I also
-        co-direct UEI's
-        <a href="https://urbanequityinstitute.org/pi-lab">Policy Intelligence Lab (PI-Lab)</a>
-        that develops public sector scholarship using large language models and produces research on AI policy, 
-        ethics, and regulatory affairs. 
-      </p>
+  <section id="research"><h2><span class="acc">02</span>Research</h2>
+  {%- for x in site.data.research %}
+    <div class="e"><div class="d acc">{{ x.dates }}</div><div>
+      <h3>{{ x.organization }}</h3><p class="role">{{ x.role }}</p>
+      {%- if x.summary %}<p class="one">{{ x.summary }}</p>{% endif %}
+    </div></div>
+  {%- endfor %}
+  </section>
+
+  <section id="talks"><h2><span class="acc">03</span>Talks</h2><p class="lead">Talks, panels and research presentations.</p>
+  {%- for t in site.data.talks %}
+    <div class="w"><div class="acc wd">{{ t.date }}</div><div><h4>{{ t.title }}</h4><p>{{ t.venue }}{% if t.role %} · {{ t.role }}{% endif %}</p></div></div>
+  {%- endfor %}
+  </section>
+
+  {%- assign total = 0 -%}
+  {%- for g in site.data.publications -%}{%- assign total = total | plus: g.items.size -%}{%- endfor %}
+  <section id="writing"><h2><span class="acc">04</span>Writing</h2><p class="lead">{{ total }} pieces: research, commentary and columns.</p>
+  {%- for g in site.data.publications %}
+    <div class="wg"><h3 class="wh">{{ g.group }}<span class="acc">{{ g.items.size }}</span></h3>
+    {%- if g.note %}<p class="wn">{{ g.note }}</p>{% endif %}
+    {%- for i in g.items %}
+      <div class="w"><div class="acc wd">{{ i.date }}</div><div><h4>{% if i.url %}<a href="{{ i.url }}">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %}</h4>{% if i.venue %}<p>{{ i.venue }}</p>{% endif %}</div></div>
+    {%- endfor %}
     </div>
+  {%- endfor %}
+  </section>
 
-    <div class="about-affiliations">
-      <h2>Affiliations</h2>
-      <div class="affiliation-grid">
-        <div class="affiliation-item">
-          <strong>Columbia College</strong>
-          B.A., Political Science &amp; Urban Studies
-        </div>
-        <div class="affiliation-item">
-          <strong>Columbia Political Review</strong>
-          American Political Criticism Columnist (2025-6)
-        </div>
-        <div class="affiliation-item">
-          <strong>Urban Equity Institute</strong>
-          Founder &amp; Principal
-        </div>
-        <div class="affiliation-item">
-          <strong>Columbia Spectator</strong>
-          Architectural-Political Theory Columnist (2023-5)
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+  <section id="education"><h2><span class="acc">05</span>Education</h2>
+  {%- for x in site.data.education %}
+    <div class="w cvr"><div class="acc wd">{{ x.date }}</div><div><h4>{{ x.school }}</h4><p>{{ x.degree }}</p></div></div>
+  {%- endfor %}
+  </section>
+
+  <section id="skills"><h2><span class="acc">06</span>Skills</h2>
+  {%- for x in site.data.skills %}
+    <div class="w cvr"><div class="acc wd">{{ x.label }}</div><div><h4>{{ x.value }}</h4></div></div>
+  {%- endfor %}
+  </section>
+
+  <footer class="acc"><span>© {{ site.time | date: "%Y" }} {{ p.name }}</span><a href="#top" id="totop">Back to top ↑</a></footer>
+</div></main>
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

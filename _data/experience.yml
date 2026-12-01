@@ -1,0 +1,55 @@
+# EXPERIENCE: shown in section 01, top to bottom in this order.
+# To add a job, copy one block (from "- dates:" down) and paste it where you want it.
+#   dates:        any text, e.g. "Sept 2026 – Present"
+#   organization: name shown in bold
+#   url:          optional link on the organization name (delete the line for no link)
+#   role:         your title
+#   summary:      one line under the title
+#   details:      optional bullet points, hidden behind a "Details" toggle (delete for none)
+
+- dates: Sept 2026 – Present
+  organization: FTI Consulting
+  url: "https://www.fticonsulting.com"
+  role: Technology Consultant, Advanced Analytics
+  summary: M&A, investigations, regulatory matters and complex legal productions for corporate and law firm clients.
+  details:
+  - Translate large-scale document review into written analysis that shapes client strategy
+  - Use AI-enabled review tools; Reveal certified
+  - Rejoined full-time after a 2025 internship
+- dates: Nov 2024 – Oct 2026
+  organization: The Urban Equity Institute
+  url: "http://urbanequityinstitute.org"
+  role: Founder & Principal
+  summary: Independent research think tank on technology, public policy and economics, home to SCOPE, the Democracy and Public Policy Practice and the Policy Intelligence Lab.
+  details:
+  - Grew from two people to a six-person executive team and about a dozen contributors within six months
+  - Contributors at Columbia, Princeton, Dartmouth, Barnard, Wesleyan and St Andrews
+  - Wrote the mission, designed the executive team's partnership system, and built the website and publishing workflow
+  - Co-directed the Democracy and Public Policy Practice and the Policy Intelligence Lab, which focuses on AI policy and public-sector research
+- dates: May – Aug 2025
+  organization: FTI Consulting
+  url: "https://www.fticonsulting.com"
+  role: Technology Consulting Intern, Advanced Analytics
+  summary: Evidence surfacing for litigation, second requests and economic disputes.
+  details:
+  - Worked in Relativity and Brainspace with structured data ingestion and analysis
+  - Supported FTI's internal AI platform through quantitative analysis and testing NLP model outputs
+- dates: Sept 2024 – Apr 2025
+  organization: NYC Mayor's Office of Immigrant Affairs
+  role: Community Outreach & Policy Intern
+  summary: Policy recommendations on access to essential services for immigrant New Yorkers.
+  details:
+  - Produced outreach briefs adopted by the Mayor's Office
+  - Worked with City Council and agency stakeholders on service-gap analysis and crisis communication
+- dates: Sept 2023 – Apr 2025
+  organization: Columbia Global Research and Consulting Group
+  role: President & Executive Board Chair; previously VP of Development
+  summary: Student consulting group delivering projects for New York organizations.
+  details:
+  - Led twelve vice presidents on projects in education and healthcare
+  - Trained more than 50 consultants in research methods and stakeholder engagement
+- dates: Apr 2024 – Apr 2025
+  organization: Barnard-Columbia Urban Review
+  url: "https://www.bcurbanreview.com"
+  role: Editor-in-Chief
+  summary: Ran the editorial board of Columbia's undergraduate journal of urban affairs.
