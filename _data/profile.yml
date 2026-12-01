@@ -1,0 +1,18 @@
+# PROFILE: the top of the page and the navigation bar.
+#   tagline:  the one-liner under your name
+#   about:    the paragraph under the one-liner
+#   email:    used by "Email" in the nav bar and "Say hello"
+#   resume:   the PDF the "Resume" link opens. To update it, add the new PDF to
+#             assets/ and change this path (e.g. /assets/Barrett_Resume_2026.pdf)
+#   location / timezone: the live clock under "Say hello"
+#   photo:    the round headshot
+
+name: Ishaan Barrett
+tagline: Technology consultant working where law, data and public policy meet.
+about: I'm a technology consultant in FTI Consulting's Advanced Analytics practice, where I support corporate and law firm clients as they manage their most complex legal and organizational challenges. Before FTI, I studied Political Science and Urban Studies at Columbia, where my research focused on public and fiscal policy, urban affairs, and behavioral economics. I held research fellowships with Columbia's Eric H. Holder Jr. Initiative, the Harriman Institute, IRCPL, and the Gilder Lehrman Institute, and wrote columns for the Columbia Daily Spectator and the Columbia Political Review. Originally from Washington, DC; based in New York.
+email: i.barrett@columbia.edu
+linkedin: "https://www.linkedin.com/in/ishaan-barrett"
+resume: /assets/Barrett_CV_3-25.pdf
+location: New York, NY
+timezone: America/New_York
+photo: /assets/images/avatar.jpg

@@ -1,283 +1,188 @@
-peer_reviewed:
-  - title: "Weaponizing Federal Spending: Agency Ideology, Independence, and the National Budget in the Second Trump Administration"
-    journal: "Journal of Philosophy, Politics & Economics (JPPE)"
-    venue: "Center for Philosophy, Politics, and Economics, Brown University"
-    issue: "Spring 2026"
-    status: forthcoming
-    authors: "Ishaan Barrett"
+# WRITING: shown in section 04. Each "group" is a heading (Peer-reviewed research,
+# Columbia Daily Spectator, ...) with its pieces listed underneath, newest first.
+# Counts next to each heading and the total are calculated automatically.
+#   date:  "Mon YYYY" (e.g. "Jun 2026"), or "Forthcoming" if not yet published
+#   title: the piece's title
+#   venue: optional line under the title (journal, issue)
+#   url:   optional link on the title
+# To add a piece, copy one item (from "- date:") into the right group.
+# To add a new group, copy a whole "- group:" block.
 
-  - title: "Heritage Throughlines in Geopolitical Conflict: Urban Identity and Immigrant Placemaking in Little Ukraine, NYC"
-    journal: "The Birch Journal"
-    venue: "Department of Slavic Languages, Columbia University"
-    issue: "Spring 2026"
-    status: published
-    authors: "Ishaan Barrett"
+- group: Peer-reviewed research
+  items:
+  - date: "Forthcoming"
+    title: "Weaponizing Federal Spending: Agency Ideology, Independence, and the National Budget in the Second Trump Administration"
+    venue: Journal of Philosophy, Politics & Economics, Brown University
+  - date: Jun 2026
+    title: "Heritage Throughlines in Geopolitical Conflict: Urban Identity and Immigrant Placemaking in Little Ukraine, NYC"
+    venue: The Birch Journal, Columbia University
     url: "https://www.thebirchjournal.com/blog/heritage-throughlines-in-geopolitical-conflict-urban-identity-and-immigrant-placemaking-in-little-ukraine-nyc"
-
-  - title: "Histories of Privatization: Examining Culture, Legal Conflict, and Economic Transformation at Adams Morgan Plaza in Washington, DC"
-    journal: "The Stanford Undergraduate Research Journal"
-    venue: "Stanford University"
-    issue: "Vol 20, No. 2, Spring 2025, 1–11"
-    status: published
-    authors: "Ishaan Barrett"
+  - date: Jun 2025
+    title: "Histories of Privatization: Examining Culture, Legal Conflict, and Economic Transformation at Adams Morgan Plaza in Washington, DC"
+    venue: Stanford Undergraduate Research Journal, vol. 20, no. 2
     url: "https://ojs.stanford.edu/ojs/index.php/surj/article/view/3676"
-
-  - title: "Visualizing Housing Borderlands: Histories of Migration, Multiculturalism, Capital Flight, and Urban Conflict in Washington, DC"
-    journal: "Roots"
-    venue: "The Center for the Study of Ethnicity and Race, Columbia University"
-    issue: "Spring 2025, 12–14"
-    status: published
-    authors: "Ishaan Barrett"
-
-  - title: "Spatializing Grief: Examining the Rhetoric, Architecture, and Personification of Loss at the 9/11 Memorial and Museum"
-    journal: "Barnard-Columbia Urban Review"
-    issue: "December 6, 2024, 57–69"
-    status: published
-    authors: "Ishaan Barrett"
-    url: "https://bcurbanreview.com"
-
-working_papers:
-  - title: "Building a RAG-Intelligent Retrieval Policy Analysis Engine for Congressional Legislation"
-    venue: "The Policy Intelligence Lab, The Urban Equity Institute"
-    date: "November 24, 2025"
-    authors: "Ishaan Barrett"
+  - date: Apr 2025
+    title: "Visualizing Housing Borderlands: Histories of Migration, Multiculturalism, Capital Flight, and Urban Conflict in Washington, DC"
+    venue: Roots, Center for the Study of Ethnicity and Race, Columbia University
+- group: Working papers
+  items:
+  - date: Nov 2025
+    title: Building a RAG-Intelligent Retrieval Policy Analysis Engine for Congressional Legislation
+    venue: Policy Intelligence Lab, Urban Equity Institute
     url: "https://urbanequityinstitute.org/our-work/rag-intelligent-pipeline"
-
-  - title: "PCA Clustering and Topic Modeling of New York City PPRs Demonstrate Typological Differences in Content and Success Rate of DOI Interventions in City Governance"
-    venue: "The Democracy and Public Policy Practice, The Urban Equity Institute"
-    date: "November 15, 2025"
-    authors: "Ishaan Barrett and Rohit Barrett"
+  - date: Nov 2025
+    title: PCA Clustering and Topic Modeling of New York City PPRs Demonstrate Typological Differences in Content and Success Rate of DOI Interventions in City Governance
+    venue: With Rohit Barrett · Democracy and Public Policy Practice, Urban Equity Institute
     url: "https://urbanequityinstitute.org/our-work/rag-intelligent-pipeline-ajdmf"
-
-  - title: "Communication is Key: Instituting Reform in New York's IDNYC-Mayoral Partnership for Immigrant New York"
-    venue: "SCOPE, The Urban Equity Institute"
-    date: "July 4, 2025"
-    authors: "Ishaan Barrett"
+  - date: Jul 2025
+    title: "Communication is Key: Instituting Reform in New York's IDNYC-Mayoral Partnership for Immigrant New York"
+    venue: SCOPE, Urban Equity Institute
     url: "https://urbanequityinstitute.org/our-work/communication-is-key-instituting-reform-in-new-yorks-idnyc-mayoral-partnership-for-immigrant-new-york"
-
-  - title: "Contracting Trust in NYC: MOIA, City Council, and Overseeing Pro-Immigrant Services"
-    venue: "SCOPE, The Urban Equity Institute"
-    date: "June 15, 2025"
-    authors: "Ishaan Barrett"
+  - date: Jun 2025
+    title: "Contracting Trust in NYC: MOIA, City Council, and Overseeing Pro-Immigrant Services"
+    venue: SCOPE, Urban Equity Institute
     url: "https://urbanequityinstitute.org/our-work/contracting-trust-in-nyc-moia-city-council-and-overseeing-pro-immigrant-services"
-
-magazine_articles:
-  - title: "The Closed Campus: A Study of Academic, Social, and Cultural Dissonance at Columbia University Through (Spatial) Ethnography"
-    journal: "Harvard Urban Review"
-    venue: "Harvard Graduate School of Design"
-    issue: "Spring 2026"
-    status: forthcoming
-    authors: "Ishaan Barrett"
-
-  - title: "The Limits of Public Duty and the Architecture of Emergency"
-    journal: "Pidgin"
-    venue: "Princeton University School of Architecture"
-    issue: "34, Spring 2026"
-    status: forthcoming
-    authors: "Ishaan Barrett"
-
-  - title: "Hyderabad and Hitech-city: Reflections on a Changing Urban Culture"
-    journal: "URBAN Magazine"
-    venue: "Columbia University GSAPP"
-    issue: "25, Spring 2024, 40–45"
-    status: published
-    authors: "Ishaan Barrett"
+- group: Magazine articles
+  items:
+  - date: "Forthcoming"
+    title: "The Closed Campus: A Study of Academic, Social, and Cultural Dissonance at Columbia University Through (Spatial) Ethnography"
+    venue: Harvard Urban Review, Harvard GSD
+  - date: "Forthcoming"
+    title: The Limits of Public Duty and the Architecture of Emergency
+    venue: Pidgin 34, Princeton School of Architecture
+  - date: Apr 2024
+    title: "Hyderabad and Hitech-city: Reflections on a Changing Urban Culture"
+    venue: URBAN Magazine 25, Columbia GSAPP
     url: "https://issuu.com/gsapp_digitalpublishing/docs/urban_magazine_for_web"
-
-  - title: "The City as a State"
-    journal: "Barnard-Columbia Urban Review"
-    issue: "April 2024"
-    status: published
-    authors: "Ishaan Barrett"
+  - date: Apr 2024
+    title: The City as a State
+    venue: Barnard-Columbia Urban Review
     url: "https://www.bcurbanreview.com/the-city-as-a-state"
-
-  - title: "Eat, Pray, Love and Cinemas of Ruin: Valuing Heritage and Memory in Changing Urban Landscapes"
-    journal: "Barnard-Columbia Urban Review"
-    issue: "December 2023"
-    status: published
-    authors: "Ishaan Barrett"
+  - date: Dec 2023
+    title: "Eat, Pray, Love and Cinemas of Ruin: Valuing Heritage and Memory in Changing Urban Landscapes"
+    venue: Barnard-Columbia Urban Review
     url: "https://www.bcurbanreview.com/city-ruins"
-
-  - title: "Deconstructing New York: On Jennifer Williams Photographing the Peripheral City"
-    journal: "Barnard-Columbia Urban Review"
-    issue: "December 2023"
-    status: published
-    authors: "Ishaan Barrett"
+  - date: Dec 2023
+    title: "Deconstructing New York: On Jennifer Williams Photographing the Peripheral City"
+    venue: Barnard-Columbia Urban Review
     url: "https://www.bcurbanreview.com/deconstructing-new-york"
-
-  - title: "Human Relationships, Built Environments, and the City Block in India and the US: An Interview"
-    journal: "Harvard Urban Review"
-    venue: "Harvard Graduate School of Design"
-    issue: "2023, 28–31"
-    status: published
-    authors: "Ishaan Barrett"
+  - date: Mar 2023
+    title: "Human Relationships, Built Environments, and the City Block in India and the US: An Interview"
+    venue: Harvard Urban Review, Harvard GSD
     url: "https://harvardurbanreview.org"
-
-policy:
-  - title: "DACA as a Model: Expanding Critical Region-Specific Support Programs to Lower Asylum Backlogs"
-    journal: "Columbia Political Journal"
-    issue: "April 2025, 84–85"
-    authors: "Ishaan Barrett"
-
-  - title: "Eminent Domain Reform: Addressing Systemic Failures and Historical Exclusion in Urban Land Disputes"
-    journal: "Columbia Political Journal"
-    issue: "April 2024, 27–29"
-    authors: "Ishaan Barrett"
-
-political_commentary:
-  - title: "Flooding the Zone and the Death of American Democracy"
-    publication: "Columbia Political Review Magazine"
-    date: "June 9, 2026"
+- group: Policy memos
+  items:
+  - date: Apr 2025
+    title: "DACA as a Model: Expanding Critical Region-Specific Support Programs to Lower Asylum Backlogs"
+    venue: Columbia Political Journal
+  - date: Apr 2024
+    title: "Eminent Domain Reform: Addressing Systemic Failures and Historical Exclusion in Urban Land Disputes"
+    venue: Columbia Political Journal
+- group: Columbia Political Review
+  note: American politics columnist, 2025–26. Outstanding Columnist Award, 2025.
+  items:
+  - date: Jun 2026
+    title: Flooding the Zone and the Death of American Democracy
+    venue: Magazine
     url: "https://www.cpreview.org/articles/2026/6/yeq32hkqom2e06jz37p9ut3mthdla4"
-
-  - title: "Trump, Iran, and the Death of Political Promise"
-    publication: "Columbia Political Review Magazine"
-    date: "March 4, 2026"
+  - date: Mar 2026
+    title: Trump, Iran, and the Death of Political Promise
+    venue: Magazine
     url: "https://www.cpreview.org/articles/2026/3/yxovzavomv2aybw98k3erl08e6c180"
-    
-  - title: "Fast Justice and The Court Enabling Trump"
-    publication: "Columbia Political Review Online"
-    date: "February 2, 2026"
+  - date: Feb 2026
+    title: Fast Justice and The Court Enabling Trump
+    venue: Online
     url: "https://www.cpreview.org/articles/2026/2/7mv5w7wv0leegdkw8tq243iadkz69h"
-
-  - title: "Unscripted: Even LLMs Think Trump's Speeches are Strange"
-    publication: "Columbia Political Review Online"
-    date: "November 24, 2025"
+  - date: Nov 2025
+    title: "Unscripted: Even LLMs Think Trump's Speeches are Strange"
+    venue: Online
     url: "https://www.cpreview.org/articles/2025/11/unscripted-even-llms-think-trumps-speeches-are-strange"
-
-  - title: "Along the Hudson, Democracy Holds Fast"
-    publication: "Columbia Political Review Online"
-    date: "November 18, 2025"
+  - date: Nov 2025
+    title: Along the Hudson, Democracy Holds Fast
+    venue: Online
     url: "https://www.cpreview.org/articles/2025/11/along-the-hudson-democracy-holds-fast"
-
-  - title: "From Wharton to War: American Higher-Ed in the Trump Administration"
-    publication: "Columbia Political Review Online"
-    date: "May 9, 2025"
+  - date: May 2025
+    title: "From Wharton to War: American Higher-Ed in the Trump Administration"
+    venue: Online
     url: "https://www.cpreview.org/articles/2025/5/xyzi2e9hnmvdvy8j3kwkn920djikhq"
-
-  - title: "Trump, The Very Hungry Caterpillar"
-    publication: "Columbia Political Review Magazine"
-    date: "January 30, 2025"
-    note: "23, 1 (2025): 19–21"
-    url: "http://www.cpreview.org/articles/2025/1/trump-the-very-hungry-caterpillar"
-
-  - title: "Adams, Trump, and the Fall of Gotham"
-    publication: "Columbia Political Review Online"
-    date: "February 24, 2025"
+  - date: Feb 2025
+    title: Adams, Trump, and the Fall of Gotham
+    venue: Online
     url: "https://www.cpreview.org/articles/2025/2/adams-trump-and-the-fall-of-gotham"
-
-  - title: "How to Tank Your International Image in Four Weeks"
-    publication: "Columbia Political Review Online"
-    date: "February 12, 2025"
+  - date: Feb 2025
+    title: How to Tank Your International Image in Four Weeks
+    venue: Online
     url: "https://www.cpreview.org/articles/2025/2/how-to-tank-your-national-image-in-four-weeks"
-
-editorials:
-  - title: "Proactive Capital Planning and Support for Libraries is Overdue"
-    publication: "Columbia Daily Spectator"
-    date: "December 8, 2025"
+  - date: Jan 2025
+    title: Trump, The Very Hungry Caterpillar
+    venue: Magazine, vol. 23, no. 1
+    url: "https://www.cpreview.org/articles/2025/1/trump-the-very-hungry-caterpillar"
+- group: Columbia Daily Spectator
+  note: Opinion columnist, 2023–25. Cited by the New York Review of Architecture and MSNBC.
+  items:
+  - date: Dec 2025
+    title: Proactive Capital Planning and Support for Libraries is Overdue
     url: "https://www.columbiaspectator.com/opinion/2025/12/08/proactive-capital-planning-and-support-for-libraries-is-overdue/"
-
-  - title: "What's Going on With College Walk?"
-    publication: "Columbia Daily Spectator"
-    date: "November 7, 2025"
+  - date: Nov 2025
+    title: What's Going on With College Walk?
     url: "https://www.columbiaspectator.com/opinion/2025/11/07/whats-going-on-with-college-walk/"
-
-  - title: "Yes, There is Space for Shared Governance at Columbia"
-    publication: "Columbia Daily Spectator"
-    date: "October 7, 2025"
+  - date: Oct 2025
+    title: Yes, There is Space for Shared Governance at Columbia
     url: "https://www.columbiaspectator.com/opinion/2025/10/07/yes-there-is-space-for-shared-governance-at-columbia/"
-
-  - title: "A place among its peers: Learning from the 'Columbia lesson' at Harvard"
-    publication: "Columbia Daily Spectator"
-    date: "May 5, 2025"
+  - date: May 2025
+    title: "A Place Among its Peers: Learning from the 'Columbia Lesson' at Harvard"
     url: "https://www.columbiaspectator.com/opinion/2025/05/05/a-place-among-its-peers-learning-from-the-columbia-lesson-at-harvard/"
-
-  - title: "A New Era of Gate Closures"
-    publication: "Columbia Daily Spectator"
-    date: "April 8, 2025"
+  - date: Apr 2025
+    title: A New Era of Gate Closures
     url: "https://www.columbiaspectator.com/opinion/2025/04/08/a-new-era-of-gate-closures/"
-
-  - title: "What are Columbia's gate closures costing?"
-    publication: "Columbia Daily Spectator"
-    date: "March 5, 2025"
+  - date: Mar 2025
+    title: What are Columbia's Gate Closures Costing?
     url: "https://www.columbiaspectator.com/opinion/2025/03/05/what-are-columbias-gate-closures-costing/"
-
-  - title: "The tents at Morningside campus entrances exemplify absurd campus safety measures at their most extreme"
-    publication: "Columbia Daily Spectator"
-    date: "February 23, 2025"
+  - date: Feb 2025
+    title: The Tents at Morningside Campus Entrances Exemplify Absurd Campus Safety Measures at Their Most Extreme
     url: "https://www.columbiaspectator.com/opinion/2025/02/23/the-tents-at-morningside-campus-entrances-exemplify-absurd-campus-safety-measures-at-their-most-extreme/"
-
-  - title: "It's Time To Act, Columbia"
-    publication: "Columbia Daily Spectator"
-    date: "December 8, 2024"
+  - date: Dec 2024
+    title: It's Time To Act, Columbia
     url: "https://www.columbiaspectator.com/opinion/2024/12/08/its-time-to-act-columbia/"
-
-  - title: "Columbia Prepares for Tree Lighting, but for Whom?"
-    publication: "Columbia Daily Spectator"
-    date: "December 3, 2024"
+  - date: Dec 2024
+    title: Columbia Prepares for Tree Lighting, but for Whom?
     url: "https://www.columbiaspectator.com/opinion/2024/12/03/columbia-prepares-for-tree-lighting-but-for-whom/"
-
-  - title: "It's Time To Speak, Columbia"
-    publication: "Columbia Daily Spectator"
-    date: "November 13, 2024"
+  - date: Nov 2024
+    title: It's Time To Speak, Columbia
     url: "https://www.columbiaspectator.com/opinion/2024/11/13/its-time-to-speak-columbia/"
-
-  - title: "Campus building restrictions undermine necessary post-election civic discourse"
-    publication: "Columbia Daily Spectator"
-    date: "November 12, 2024"
+  - date: Nov 2024
+    title: Campus Building Restrictions Undermine Necessary Post-Election Civic Discourse
     url: "https://www.columbiaspectator.com/main/2024/11/12/campus-building-restrictions-undermine-necessary-post-election-civic-discourse/"
-
-  - title: "New designs for on-campus closures reinforce polarization and undermine efforts to rebuild dialogue"
-    publication: "Columbia Daily Spectator"
-    date: "October 30, 2024"
+  - date: Oct 2024
+    title: New Designs for On-Campus Closures Reinforce Polarization and Undermine Efforts to Rebuild Dialogue
     url: "https://www.columbiaspectator.com/opinion/2024/10/30/new-designs-for-on-campus-closures-reinforce-polarization-and-undermine-efforts-to-rebuild-dialogue/"
-
-  - title: "Moving Past Restrictions: Charting a Course for Columbia's Gate Closures"
-    publication: "Columbia Daily Spectator"
-    date: "October 9, 2024"
+  - date: Oct 2024
+    title: "Moving Past Restrictions: Charting a Course for Columbia's Gate Closures"
     url: "https://www.columbiaspectator.com/main/2024/10/09/moving-past-restrictions-charting-a-course-for-columbias-gate-closures/"
-
-  - title: "Campus Status Color-Coding Puts Future Closures on a Hair Trigger"
-    publication: "Columbia Daily Spectator"
-    date: "August 7, 2024"
+  - date: Aug 2024
+    title: Campus Status Color-Coding Puts Future Closures on a Hair Trigger
     url: "https://www.columbiaspectator.com/opinion/2024/08/07/campus-status-color-coding-puts-future-closures-on-a-hair-trigger/"
-
-  - title: "Architecting Change and the Politics of Space: We've never been here before"
-    publication: "Columbia Daily Spectator"
-    date: "April 24, 2024"
+  - date: Apr 2024
+    title: "Architecting Change and the Politics of Space: We've Never Been Here Before"
     url: "https://www.columbiaspectator.com/opinion/2024/04/24/architecting-change-and-the-politics-of-space-weve-never-been-here-before/"
-
-  - title: "Pandemic to public safety: The shifting purpose of campus swipe access"
-    publication: "Columbia Daily Spectator"
-    date: "April 12, 2024"
+  - date: Apr 2024
+    title: "Pandemic to Public Safety: The Shifting Purpose of Campus Swipe Access"
     url: "https://www.columbiaspectator.com/opinion/2024/04/12/pandemic-to-public-safety-the-shifting-purpose-of-campus-swipe-access/"
-
-  - title: "Missing poles flag the University's mission"
-    publication: "Columbia Daily Spectator"
-    date: "March 29, 2024"
+  - date: Mar 2024
+    title: Missing Poles Flag the University's Mission
     url: "https://www.columbiaspectator.com/opinion/2024/03/29/missing-poles-flag-the-universitys-mission/"
-
-  - title: "At Columbia, sitting outside with your friends is a radical act of campus community"
-    publication: "Columbia Daily Spectator"
-    date: "March 7, 2024"
+  - date: Mar 2024
+    title: At Columbia, Sitting Outside With Your Friends is a Radical Act of Campus Community
     url: "https://www.columbiaspectator.com/main/2024/03/07/at-columbia-sitting-outside-with-your-friends-is-a-radical-act-of-campus-community/"
-
-  - title: "Swipe access to Journalism Library prioritizes division over the democratization of public-facing campus space"
-    publication: "Columbia Daily Spectator"
-    date: "February 25, 2024"
+  - date: Feb 2024
+    title: Swipe Access to Journalism Library Prioritizes Division Over the Democratization of Public-Facing Campus Space
     url: "https://www.columbiaspectator.com/opinion/2024/02/25/swipe-access-to-journalism-library-prioritizes-division-over-the-democratization-of-public-facing-campus-space/"
-
-  - title: "Metal Barriers Cloister Campus Heritage Sites at the Cost of Campus Inclusivity and Community"
-    publication: "Columbia Daily Spectator"
-    date: "February 10, 2024"
+  - date: Feb 2024
+    title: Metal Barriers Cloister Campus Heritage Sites at the Cost of Campus Inclusivity and Community
     url: "https://www.columbiaspectator.com/opinion/2024/02/10/metal-barriers-cloister-campus-heritage-sites-at-the-cost-of-campus-inclusivity-and-community/"
-
-  - title: "Manhattanville and Columbia's new renovations leave little breathing room for the arts and humanities"
-    publication: "Columbia Daily Spectator"
-    date: "November 29, 2023"
+  - date: Nov 2023
+    title: Manhattanville and Columbia's New Renovations Leave Little Breathing Room for the Arts and Humanities
     url: "https://www.columbiaspectator.com/opinion/2023/11/29/manhattanville-and-columbias-new-renovations-leave-little-breathing-room-for-the-arts-and-humanities/"
-
-  - title: "Hostile Architecture and the Fourth Purpose: How Columbia's Gate Closures Work against the University and Public Good"
-    publication: "Columbia Daily Spectator"
-    date: "November 1, 2023"
+  - date: Nov 2023
+    title: "Hostile Architecture and the Fourth Purpose: How Columbia's Gate Closures Work Against the University and Public Good"
     url: "https://www.columbiaspectator.com/opinion/2023/11/01/hostile-architecture-and-the-fourth-purpose-how-columbias-gate-closures-work-against-the-university-and-public-good/"

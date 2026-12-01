@@ -1,7 +1,7 @@
 # Site Settings
 title: Ishaan Barrett
 description: >-
-  Public policy and urban affairs researcher, legal analyst and consultant. Columbia University.
+  Technology consultant at FTI Consulting in New York, working where law, data and public policy meet.
 url: "https://ishaanbarrett.com"
 baseurl: ""
 
@@ -10,20 +10,6 @@ markdown: kramdown
 permalink: pretty
 sass:
   style: compressed
-
-# Collections
-collections:
-  pages:
-    output: true
-    permalink: /:path/
-
-# Defaults
-defaults:
-  - scope:
-      path: ""
-      type: "pages"
-    values:
-      layout: "default"
 
 # Excludes
 exclude:

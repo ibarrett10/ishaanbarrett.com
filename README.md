@@ -1,109 +1,46 @@
 # ishaanbarrett.com
 
-Academic portfolio site built with [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pages](https://pages.github.com/).
+Personal website of Ishaan Barrett, built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages. Pushing to `main` deploys it automatically through `.github/workflows/jekyll.yml` (it goes live a few minutes after the push).
 
-## Quick Start — Deploy to GitHub Pages
+## Editing the content
 
-### 1. Create the GitHub Repository
+All of the words on the site live in the `_data/` folder, one file per section. You never need to touch HTML to add or change content.
 
-1. Go to [github.com/new](https://github.com/new)
-2. Name the repo: `ishaanbarrett.com` (or `your-username.github.io` for the default GitHub Pages domain)
-3. Set it to **Public**
-4. Do **not** initialize with a README (we already have one)
+| To change… | Edit this file |
+|---|---|
+| Name, one-liner, About paragraph, email, LinkedIn, resume link, clock location | `_data/profile.yml` |
+| 01 Experience (jobs, titles, Details bullets) | `_data/experience.yml` |
+| 02 Research (fellowships) | `_data/research.yml` |
+| 03 Talks | `_data/talks.yml` |
+| 04 Writing (publications, columns, groups) | `_data/publications.yml` |
+| 05 Education | `_data/education.yml` |
+| 06 Skills | `_data/skills.yml` |
 
-### 2. Push This Site to GitHub
+Each file starts with comments explaining its fields. Entries appear on the page in the same order as in the file.
 
-Unzip the downloaded folder, then from inside it:
+**To add something**, copy an existing entry (everything from its `- ` line down to the next one), paste it where you want it to appear, and change the text.
 
-```bash
-cd ishaanbarrett.com
-git init
-git add .
-git commit -m "Initial commit — academic portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/ishaanbarrett.com.git
-git push -u origin main
-```
+**YAML tips**
+- Indentation matters: use spaces, never tabs, and line new entries up with the ones around them.
+- Put text in double quotes if it contains a colon (`:`), starts with a symbol, or is only a number. Example: `title: "Fast Justice: The Court Enabling Trump"`.
+- To remove an optional field (like `url` or `details`), delete the whole line.
 
-### 3. Enable GitHub Pages
+**To update the resume**, add the new PDF to `assets/` and change `resume:` in `_data/profile.yml` to its path, e.g. `/assets/Barrett_Resume_2026.pdf`.
 
-1. Go to your repo → **Settings** → **Pages**
-2. Under **Source**, select **GitHub Actions**
-3. GitHub will auto-detect Jekyll and build the site
+**To change the headshot**, replace `assets/images/avatar.jpg` (a square image, about 160×160 px).
 
-### 4. Connect Your Custom Domain
+## Design and code
 
-1. In your repo → **Settings** → **Pages** → **Custom domain**, enter: `ishaanbarrett.com`
-2. At your domain registrar (e.g. Namecheap, Google Domains), add DNS records:
+- `index.html`: the page template. It reads everything from `_data/` and lays it out.
+- `assets/css/site.css`: styles. The colours are defined once at the top under `:root`.
+- `assets/js/site.js`: the live clock and back-to-top link.
+- `cv/`, `publications/`, `talks/`, `contact/`: redirects from the old site's addresses, so old links keep working.
 
-   | Type  | Name | Value                    |
-   |-------|------|--------------------------|
-   | A     | @    | 185.199.108.153          |
-   | A     | @    | 185.199.109.153          |
-   | A     | @    | 185.199.110.153          |
-   | A     | @    | 185.199.111.153          |
-   | CNAME | www  | YOUR_USERNAME.github.io  |
-
-3. Check **Enforce HTTPS** once DNS propagates (can take up to 24 hours)
-
-### 5. Add a CNAME File (optional — GitHub usually creates this)
-
-If not auto-created, add a `CNAME` file in the repo root:
-
-```
-ishaanbarrett.com
-```
-
-## Local Development
+## Previewing locally (optional)
 
 ```bash
-# Install dependencies
 bundle install
-
-# Serve locally
 bundle exec jekyll serve
-
-# Visit http://localhost:4000
 ```
 
-## File Structure
-
-```
-├── _config.yml          # Site configuration
-├── _data/
-│   ├── publications.yml # Publications data (edit to add new pubs)
-│   └── talks.yml        # Talks & editorials data
-├── _includes/
-│   ├── header.html      # Site header with navigation
-│   └── footer.html      # Site footer
-├── _layouts/
-│   └── default.html     # Base HTML layout
-├── assets/
-│   ├── css/style.css    # All styles
-│   └── js/main.js       # Mobile menu toggle
-├── index.html           # About / Home page
-├── cv.html              # Curriculum Vitae
-├── publications.html    # Publications (reads from _data)
-├── talks.html           # Talks & Writing (reads from _data)
-├── contact.html         # Contact information
-├── Gemfile              # Ruby dependencies
-└── README.md            # This file
-```
-
-## Editing Content
-
-- **Add a publication**: Edit `_data/publications.yml` — add a new entry at the top
-- **Add a talk or editorial**: Edit `_data/talks.yml`
-- **Update your bio**: Edit `index.html`
-- **Update your CV**: Edit `cv.html`
-- **Change styles**: Edit `assets/css/style.css`
-
-## CV PDF
-
-Replace the `#` href in `cv.html` with the path to your PDF:
-
-```html
-<a href="/assets/Barrett_CV.pdf" class="cv-download">
-```
-
-Place the PDF in `assets/`.
+Then open http://localhost:4000.
